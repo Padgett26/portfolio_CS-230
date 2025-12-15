@@ -1,7 +1,7 @@
 # portfolio_CS-230
 Portfolio repository for CS-230 class
 
-#todo
+# Todo
 Briefly summarize The Gaming Room client and their software requirements. Who was the client? What type of software did they want you to design?
 What did you do particularly well in developing this documentation?
 What about the process of working through a design document did you find helpful when developing the code?
